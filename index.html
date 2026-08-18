@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>WOS | Wave Of Saving</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="logoBlock">
+        <h1>WOS</h1>
+
+        <p class="subtitle">Wave Of Saving</p>
+      </div>
+
+      <div class="language-switcher" aria-label="Выбор языка">
+        <button class="language-button active" type="button" data-language="ru">
+          Русский
+        </button>
+
+        <button class="language-button" type="button" data-language="en">
+          English
+        </button>
+      </div>
+
+      <nav class="main-nav">
+        <button
+          class="nav-button active"
+          data-section="about"
+          data-i18n="nav.about"
+        >
+          О нас
+        </button>
+
+        <button
+          class="nav-button"
+          data-section="catalog"
+          data-i18n="nav.catalog"
+        >
+          Каталог
+        </button>
+
+        <button
+          class="nav-button"
+          data-section="reviews"
+          data-i18n="nav.reviews"
+        >
+          Отзывы и портфолио
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about" class="content-section active">
+        <h2 data-i18n="about.title">О нашей компании</h2>
+
+        <p data-i18n="about.text">
+          WOS (Wave Of Saving) - компания, которая создает современные готовые
+          сайты для клиентов. Мы помогаем бизнесу, авторам и стартапам запускать
+          красивые, быстрые и профессиональные сайты. Наша цель - помогать
+          клиентам экономить время и деньги, получая качественные цифровые
+          продукты.
+        </p>
+      </section>
+
+      <section id="catalog" class="content-section">
+        <h2 data-i18n="catalog.title">Чем мы занимаемся</h2>
+
+        <ul>
+          <li data-i18n="catalog.item1">Создаем современные готовые сайты</li>
+
+          <li data-i18n="catalog.item2">Владельцы биржи WosFlow</li>
+
+          <li data-i18n="catalog.item3">
+            Упрощаем жизнь людей в разных сферах через наши проекты
+          </li>
+        </ul>
+
+        <div class="catalog-form-wrapper">
+          <h3 data-i18n="form.title">Оставить заявку</h3>
+          <p class="form-subtitle" data-i18n="form.subtitle">
+            Расскажите о проекте - мы скоро свяжемся с вами.
+          </p>
+
+          <div class="catalog-form">
+            <script src="https://forms.yandex.ru/_static/embed.js"></script>
+            <iframe
+              src="https://forms.yandex.ru/u/69d82e174936391b40b688a6?iframe=1"
+              frameborder="0"
+              name="ya-form-69d82e174936391b40b688a6"
+              width="650"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section id="reviews" class="content-section">
+        <h2 data-i18n="reviews.title">Отзывы и портфолио</h2>
+        <ul>
+          <!-- <p data-i18n="reviews.placeholder">Скоро...</p> -->
+          <a
+            href="https://leksik-phew.github.io/VoiceEmoji/"
+            target="_blank"
+            rel="noopener noreferrer"
+            style="text-decoration: none; color: inherit"
+          >
+            <li data-i18n="catalog.item4">
+              VoiceEmoji - анализатор эмоций по голосу
+            </li>
+          </a>
+          <a
+            href="https://leksik-phew.github.io/t_bank_tg_bot/"
+            target="_blank"
+            rel="noopener noreferrer"
+            style="text-decoration: none; color: inherit"
+          >
+            <li data-i18n="catalog.item5">
+              Сайт-переходник на новостного telegram-бота
+            </li>
+          </a>
+          <a
+            href="https://bessolitsingleb.github.io/bch/"
+            target="_blank"
+            rel="noopener noreferrer"
+            style="text-decoration: none; color: inherit"
+          >
+            <li data-i18n="catalog.item6">
+              Экосистема для контейнерного терминала(ЭДКТ) - демонстрационная
+              версия
+            </li>
+          </a>
+          <a
+            href="https://tc-moskva.netlify.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            style="text-decoration: none; color: inherit"
+          >
+            <li data-i18n="catalog.item7">
+              Сайт для ТЦ "Москва", г. Уссурийск
+            </li>
+          </a>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-heading">
+          <p class="footer-eyebrow">WOS</p>
+          <h2 data-i18n="contacts.title">Контакты</h2>
+          <p class="footer-subtitle" data-i18n="contacts.subtitle">
+            Обсудим сайт, запуск проекта или партнерство в удобном для вас
+            формате.
+          </p>
+        </div>
+
+        <!-- <a
+          class="instagram-link"
+          href="https://www.instagram.com/waveofsaving?igsh=aGplZ3EzY2UwN2lm&utm_source=qr"
+          target="_blank"
+          rel="noopener"
+        >
+          <span>Instagram</span>
+          <strong>@waveofsaving</strong>
+        </a> -->
+
+        <div class="contacts-grid">
+          <article class="contact">
+            <div class="contact-header">
+              <h3 data-i18n="contacts.gleb">Глеб</h3>
+              <p class="role" data-i18n="contacts.coceo">Со-CEO</p>
+            </div>
+
+            <p class="contact-line">
+              <span data-i18n="contacts.phone">Телефон</span
+              ><a href="tel:+79146885782">+7 914 688 5782</a>
+            </p>
+            <p class="contact-line">
+              <span>Telegram</span
+              ><a href="https://t.me/bissalitsin" target="_blank" rel="noopener"
+                >@bissalitsin</a
+              >
+            </p>
+          </article>
+
+          <article class="contact">
+            <div class="contact-header">
+              <h3 data-i18n="contacts.marat">Марат</h3>
+              <p class="role" data-i18n="contacts.coceo">Со-CEO</p>
+            </div>
+
+            <p class="contact-line">
+              <span data-i18n="contacts.phone">Телефон</span
+              ><a href="tel:+79841506064">+7 984 150 6064</a>
+            </p>
+            <p class="contact-line">
+              <span>Telegram</span
+              ><a href="https://t.me/marat_wos" target="_blank" rel="noopener"
+                >@marat_ws</a
+              >
+            </p>
+          </article>
+
+          <article class="contact">
+            <div class="contact-header">
+              <h3 data-i18n="contacts.alex">Алекс</h3>
+              <p class="role" data-i18n="contacts.developer">
+                Главный разработчик
+              </p>
+            </div>
+
+            <p class="contact-line">
+              <span data-i18n="contacts.phone">Телефон</span
+              ><a href="tel:+79940218358">+7 994 021 8358</a>
+            </p>
+            <p class="contact-line">
+              <span data-i18n="contacts.yandex">Яндекс Мессенджер</span
+              ><a
+                href="https://yandex.ru/chat/p/86dea006-25de-4437-8109-b84b372e767e?utm_source=invite"
+                target="_blank"
+                rel="noopener"
+                >brehovaleksandr@yandex.ru</a
+              >
+            </p>
+          </article>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
